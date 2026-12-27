@@ -28,8 +28,8 @@ Right-click the tray icon to change the hotkey or start Outsound with Windows.
 ## Install
 
 1. Install the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) (x64).
-2. Download `Outsound.exe` from [Releases](https://github.com/vdybysov/outsound/releases) and put it in a folder of its own. Settings are saved next to it.
-3. Run it. The icon appears in the tray.
+2. Download the zip from [Releases](https://github.com/vdybysov/outsound/releases) and unpack `Outsound.exe` into a folder of its own. Settings are saved next to it.
+3. Run `Outsound.exe`. The icon appears in the tray.
 
 The program is not signed, so Windows may warn you on the first start.
 
