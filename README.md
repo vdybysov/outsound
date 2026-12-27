@@ -52,3 +52,7 @@ dotnet publish src -c Release -o app -p:PublishSingleFile=true -p:DebugType=none
 ```
 
 Close Outsound before building. To write a log to `outsound.log` next to the program, start it with the environment variable `OUTSOUND_LOG=1`.
+
+## License
+
+[MIT](LICENSE)
